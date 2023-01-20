@@ -20,6 +20,7 @@ Now if you were to make a conversion you would just take whatever sequence if th
 
 Signed and Unsigned Numbers:
 ???
+
    To be completely honest I do not understand this reading at all, I tried and it made me more confused! Although I do see the importance of knowing all of these as many computer systems use it. 
 
 Sources:
