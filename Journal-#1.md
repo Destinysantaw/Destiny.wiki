@@ -13,7 +13,9 @@ Reading Journal 1
 ![image](https://user-images.githubusercontent.com/122931474/213817073-3425c79e-292f-4c0e-a3f6-9f6f540e9d75.png)
 
 Now if you were to make a conversion you would just take whatever sequence if that is either binary or Hexadecimal and then switch it over to whatever base that is using. In the reading they provided a good table which helped me understand conversions:
+
 ![image](https://user-images.githubusercontent.com/122931474/213817185-e6fb7972-21d7-4fe9-ae0b-4cc9876dedce.png)
+
    I felt happy the reading provided this table because it made it a lot easier to visualize how to convert from one base to another. 
 
 Signed and Unsigned Numbers:
