@@ -1,0 +1,3 @@
+In todays lab it was interesting to see how a google doc file is translated when downloading it to the computer in different ways. For example when downloading it as a PDF showed a lot more data then a text file did. The text file only showed my text I wrote vs the Pdf showed a lot of random with out my text. - I learned Data stored digitally is represented with binary numbers. 
+
+Doing the games really helped me to see how the translation from hexadecimal to binary and binary to decimal, this was something I was really struggling on last class so this helped me a lot. I think I learned more by playing these games then I did just learning from the board, although I did not reach level 5. 
