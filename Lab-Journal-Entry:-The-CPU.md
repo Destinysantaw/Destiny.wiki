@@ -1,1 +1,1 @@
-hi
+The CPU lab we in class was very new to me, I have never worked with a simulator for computer processors. It was all very new and tricky
