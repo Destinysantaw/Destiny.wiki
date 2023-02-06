@@ -1,1 +1,7 @@
-The CPU lab we in class was very new to me, I have never worked with a simulator for computer processors. It was all very new and tricky
+The CPU lab we did in class was very new to me, I have never worked with a simulator for computer processors. It was all very new and tricky at times although I think it was a very interactive activity which gave me a lot more opportunity to learn about the simulator and how the functions and different parts of the simulator worked. 
+
+Learning how the simulator worked : 
+Getting the simulator installed was probably the most tricky part as we had to download the file, unzip the file and then go through the steps of installing the processor. This was tricky to navigate from a person that is not super tech smart but the instructions made it much easier and after I got through that it was alright. 
+
+The processor: 
+After looking at the processor and learning the stacks, the program stack, and the registers all kind of work together but in different ways it started to make more sense to me. I started working with the commands of the simulator to move data in and out of memory and registers and operations. Although for this to work I was the one that needed to supple the proper information for it to work properly. Once I learned how to give the instructions it started to be a lot more visible how the simulator really works. 
