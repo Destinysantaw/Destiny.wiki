@@ -6,4 +6,4 @@ Eric Shore
 
 Reading Journal 3
 
-Reading this weeks reading chapter 6: memory 
+Reading this weeks reading chapter 6: Memory. 
