@@ -7,3 +7,7 @@ Eric Shore
 Reading Journal 4
 
 Takeaways: In this weeks reading of chapter 6 I was able to get a good overview of how storage devices work. People store there data in many ways such as  optical media, flash media, and magnetic media such as hard drives. We use these everyday on all of our devices so to see how they really work is good to know and useful information. 
+
+* I was aware of hard drive interface because I have seen these cables multiple times, although now I have learned more about them. they are Parallel transfer, Serial transfer cables. A parallel transfer is the Transmission of multiple units of information concurrently and serial transfer is the process of sending data one bit at a time, sequentially.
+
+
