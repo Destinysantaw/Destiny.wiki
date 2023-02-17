@@ -1,4 +1,4 @@
 In this lab we used a tool called volatility to view the contents of memory, this definitely tested my skills to follow directions. If it was not done in the correct way I would not be able to get the information I was looking for. Having the physical memory we were with already been taken made it a lot easier to just focus on the examination of the memory.
 
 Using volatility:
-I found it easy to use the tool volatility although 
+I found it easy to use the tool volatility although I was also gave the commands I needed to use to find this. If I was not gave them I would have no idea how to get the information such as imageinfo, pslist or anything else. Would these be the same commands always? I know that when it went to picking a different image to examine the only thing I had to change in the command was the file name. This lab overall was easy but it looked intimidating at first!
