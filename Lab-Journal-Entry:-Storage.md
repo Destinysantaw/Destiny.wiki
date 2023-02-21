@@ -11,5 +11,6 @@ Seagate IronWolf Pro 20TB NAS Hard Drive 7200 RPM 256MB Cache CMR SATA 6.0Gb/s 3
 
 * Briefly describe the difference between SAN and NAS. Storage Area Network vs. Network-attached storage.
 
-NAS - Is a single storage device that serves files over Ethernet, usually less expensive and easier to set up
+NAS - Is a single storage device that serves files over Ethernet, usually less expensive and easier to set up.
+
 SAN - Is a tightly coupled network of multiple devices, usually more expensive and complex to set up and manage.
