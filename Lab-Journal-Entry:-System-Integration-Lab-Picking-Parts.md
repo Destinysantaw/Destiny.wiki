@@ -1,0 +1,5 @@
+In this lab we used the tool PCPartPicker this was a really interesting tool it gave the feeling of building my own system even, this made it much easier to understand how everything works together and what you need to make a realistic working system depending on what you were intending to build it for. The lab was easy to follow but it was important to really pay attention to the requirements so your system will run what you want it to properly. 
+
+* The one thing that I really learned from this lab was that there must be enough bays to hold your storage otherwise your system will really not work. This was something simple but was something I never knew before having experience with this tool.
+
+Last lab I really struggled to understand the components and how to make them all work together but this lab gave me hands on experience which helped me to better understand the components of a system and what you need to make them all properly work together.
