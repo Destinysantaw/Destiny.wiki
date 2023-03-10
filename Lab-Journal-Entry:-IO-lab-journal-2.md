@@ -1,0 +1,1 @@
+In general these tools can help to see more in-depth of how a system is running. The tools we installed helped us to see I/O properties of various devices in Linux. Be able to use these tools can help track down where something may or may not be going wrong so ultimately the system will be able to run at it's best and where limitations may be. 
