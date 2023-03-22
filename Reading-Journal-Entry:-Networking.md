@@ -9,7 +9,7 @@ Reading Journal 6
 Takeaway: 
 The networking chapter covered a lot and was a bit overwhelming because it was a lot of information but at the same time a lot of the stuff I already knew about but this chapter really covered it more in depth.
 
-* I of course already knew about wireless networks but learned the most common are wireless NICs, and then learned about access point, a wireless bridge, and a wireless router.
+* Of course I already knew about wireless networks but learned the most common are wireless NICs, and then learned about access point, a wireless bridge, and a wireless router.
 Access points- The central connecting point
 Wireless NICs - which is what is integrated into our devices (never knew it was called this)
 Wireless Router - which is the device it self that we probably all know as the "wifi box"
