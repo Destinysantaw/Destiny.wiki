@@ -1,1 +1,1 @@
-hi
+The I/0 Lab #1 was a little bit more tricky for me then some of the other labs. I know that the addresses are ranges of circuits that a device uses to send the data after they have gained the CPU's attention, which are shown in hexadecimal but I still don't exactly get the whole process behind it. 
